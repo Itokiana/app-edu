@@ -43,7 +43,7 @@ export default function HomeScreen() {
           value={subject}
           onChangeText={setSubject}
         />
-        <ThemedText style={styles.stepContainer}>Niveau</ThemedText>
+        <ThemedText type="subtitle">Niveau</ThemedText>
         <TextInput
           style={styles.input}
           placeholder="Ex: Collège"
